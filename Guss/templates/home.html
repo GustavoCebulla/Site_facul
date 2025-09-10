@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Python</title>
+    <link rel="stylesheet" href="../static/style/reset.css">
+    <link rel="stylesheet" href="../static/style/home.css">
+</head>
+<body>
+ <header>
+<div class="container-header">
+  <div class="container_banner"> 
+    <img class="banner" src="../static/img/banner.jpg" alt="Logo">
+  </div>
+    <div class="container_botoes">
+      <a href="{{url_for('home')}}" class="button-link"> HOME</a>
+      <a href="{{url_for('servicos')}}" class="button-link"> SERVIÇOS</a>
+      <a href="{{url_for('contatos')}}" class="button-link"> CONTATO</a>
+      <a href="{{url_for('curriculo')}}" class="button-link"> CURRICULO</a>
+    </div>
+<div>
+</header>
+<main>
+ <div>
+  <h2 class="titulo_conteudo"> TURMA DE LINGUAGEM DE PROGRAMAÇÃO PYTHON</h2>
+    <div class="container_imagem_descricao">
+     <img class="imagem_main" src="../static/img/sala.jpg" alt="Logo">
+      <p id="descricao">
+        Localizada no terceiro andar do campus do Centro Universitário Santa Cruz,
+        onde iniciamos o processo de aprendizado da linguagem Python e também nossas aulas teóricas de Big Data
+        posteriormente migramos para o laboratório 220.
+      </p>
+</div>
+ <div class="container_imagem_descricao">
+   <p id="descricao">
+      Localizada no terceiro andar do campus do Centro Universitário Santa Cruz,
+      onde iniciamos o processo de aprendizado da linguagem Python e também nossas aulas teóricas de Big Data
+      posteriormente migramos para o laboratório 220.
+ </p>
+  <img class="imagem_main" src="../static/img/lab.jpg" alt="Logo">
+ </div>
+</div>
+<div class="video">
+ <h3 class="titulo_conteudo">VÍDEO YOUTUBE</h3>
+ <iframe width="1310" height="700" src="https://www.youtube.com/embed/oeO26rSZ4_Y?si=kHgZiK88KcLO8ZRW" 
+ title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+<div class="mapa">
+    <h3 class="titulo_conteudo">NOSSA LOCALIZAÇÃO</h3>  
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3601.2808261810064!2d-49.305857624608414!3d-25.495679177520067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce34a3a555555%3A0xac1cc832636de5e9!2sUniSantaCruz!5e0!3m2!1spt-BR!2sbr!4v1730416360809!5m2!1spt-BR!2sbr" 
+    width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+    </main>
+
+    <footer>
+      <img class="banner" src="../static/img/CLUBE-1-1110-x-115-px-2.png" alt="logo">
+      <p class="texto_copyrigth">&copy; Copyrigth by Python Aplication class S/A</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Python</title>
+    <link rel="stylesheet" href="../static/style/reset.css">
+    <link rel="stylesheet" href="../static/style/servicos.css">
+</head>
+<body>
+ <header>
+<div class="container-header">
+  <div class="container_banner"> 
+    <img class="banner" src="../static/img/banner.jpg" alt="Logo">
+  </div>
+    <div class="container_botoes">
+      <a href="{{url_for('home')}}" class="button-link"> HOME</a>
+      <a href="{{url_for('servicos')}}" class="button-link"> SERVIÇOS</a>
+      <a href="{{url_for('contatos')}}" class="button-link"> CONTATO</a>
+      <a href="{{url_for('curriculo')}}" class="button-link"> CURRICULO</a>
+    </div>
+<div>
+</header>
+<main>
+ <ul class="servicos">
+    <li>
+       <h2>ENGENHARIA DE SOFTWARE</h2>
+       <p class="servicos_descricao"> É a area profissional responsavel pela criação, manutenção e desenvolvimento de sistemas.</p>
+       <p class="preco_servicos">R$18.000</p>
+       <img class="imagem_grid" src="../static/img/01_servico.jpg"> 
+    </li> 
+
+    <li>
+       <h2>ENGENHARIA DE DADOS</h2>
+       <p class="servicos_descricao">É uma area que trata da transformação dos dados brutos de uma empresa</p>
+       <p class="preco_servicos">R$21.000</p>
+       <img class="imagem_grid" src="../static/img/02_servico.jpg">
+    </li>  
+
+    <li>
+    <h2>ANÁLISE E CIÊNCIA DE DADOS</h2>
+    <p class="servicos_descricao">É estudo que combina praticas de matematica, estatistica, inteligencia artificial e engenharia da computação.</p>
+    <p class="preco_servicos">R$38.000</p>
+    <img class="imagem_grid" src="../static/img/03_servico.jpg">
+    </li>
+ </ul>
+</main>
+
+    <footer>
+      <img class="banner" src="../static/img/CLUBE-1-1110-x-115-px-2.png" alt="logo">
+      <p class="texto_copyrigth">&copy; Copyrigth by Python Aplication class S/A</p>
+    </footer>
+</body>
+</html>

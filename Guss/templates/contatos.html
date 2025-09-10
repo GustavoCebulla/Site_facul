@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Python</title>
+    <link rel="stylesheet" href="../static/style/reset.css">
+    <link rel="stylesheet" href="../static/style/contatos.css">
+</head>
+<body>
+ <header>
+<div class="container-header">
+  <div class="container_banner"> 
+    <img class="banner" src="../static/img/banner.jpg" alt="Logo">
+  </div>
+    <div class="container_botoes">
+      <a href="{{url_for('home')}}" class="button-link"> HOME</a>
+      <a href="{{url_for('servicos')}}" class="button-link"> SERVIÇOS</a>
+      <a href="{{url_for('contatos')}}" class="button-link"> CONTATO</a>
+      <a href="{{url_for('curriculo')}}" class="button-link"> CURRICULO</a>
+    </div>
+<div>
+</header>
+<main>
+  <form method="POST" action="{{ url_for('contatos') }}">
+  <label for="nome_e_sobrenome">Nome e Sobrenome</label>
+  <input class="input_padrao" type="text" id="nome_e_sobrenome" name="nome_e_sobrenome" required
+  placeholder="Nome e Sobrenome">
+
+  <label for="email">E-mail</label>
+  <input class="input_padrao" type="email" id="email" name="email" required
+  placeholder="seuemail@dominio.com.br">
+
+  <label for="telefone">Telefone</label>
+  <input class="input_padrao" type="tel" id="telefone" name="telefone" required
+  placeholder="(xx) xxxxx-xxxx">
+
+  <label for="mensagem">Mensagem</label>
+  <textarea class="input_padrao" cols="60" rows="10" id="mensagem" name="mensagem" required ></textarea>
+
+  <fieldset>
+    <legend>Como prefere o nosso contato</legend>
+    <label class="checkbox" for="radio_email">Email
+      <input type="radio" name="contato" value="email" id="radio_email">
+    </label>
+    <label class="checkbox" for="radio_telefone">Telefone
+      <input type="radio" name="contato" value="email" id="radio_email">
+    </label>
+    <label class="checkbox" for="radio_WhatsApp">WhatsApp
+      <input type="radio" name="contato" value="email" id="radio_email">
+    </label>
+  </fieldset>
+
+    <label class="checkbox" input type="checkbox" name="receber Informações" checked>Gostaria de receber mensagem por e-mail?
+    <input class="enviar" type="submit" value="Enviar Formulario">
+
+</main>
+
+    <footer>
+      <img class="banner" src="../static/img/CLUBE-1-1110-x-115-px-2.png" alt="logo">
+      <p class="texto_copyrigth">&copy; Copyrigth by Python Aplication class S/A</p>
+    </footer>
+</body>
+</html>

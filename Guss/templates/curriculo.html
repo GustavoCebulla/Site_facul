@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Python</title>
+    <link rel="stylesheet" href="../static/style/reset.css">
+    <link rel="stylesheet" href="../static/style/curriculo.css">
+</head>
+<body>
+ <header>
+<div class="container-header">
+  <div class="container_banner"> 
+    <img class="banner" src="../static/img/banner.jpg" alt="Logo">
+  </div>
+    <div class="container_botoes">
+      <a href="{{url_for('home')}}" class="button-link"> HOME</a>
+      <a href="{{url_for('servicos')}}" class="button-link"> SERVIÇOS</a>
+      <a href="{{url_for('contatos')}}" class="button-link"> CONTATO</a>
+      <a href="{{url_for('curriculo')}}" class="button-link"> CURRICULO</a>
+    </div>
+<div>
+</header>
+<main>
+  <div class="container_dados">
+    <div id="imagem_cv">
+        <img class="imagem_foto" src="../static/img/Imggus.jpg" alt="Foto de Gustavo">
+    </div>
+
+    <h2>Resumo</h2>
+    <p id="RESUMO">
+        Meu nome é Gustavo, tenho 21 anos e sou brasileiro. Atualmente, estou cursando Tecnologia da Informação e busco oportunidades na área de TI para aplicar meus conhecimentos e habilidades. Sou um profissional prestativo e sempre disposto a aprender e enfrentar novos desafios.
+    </p>
+    
+    <h3>Habilidades</h3>
+    <ul id="lista">
+        <li id="linhas_lista">Comunicativa</li>
+        <li id="linhas_lista">Proativa</li>
+        <li id="linhas_lista">Flexibilidade</li>
+        <li id="linhas_lista">Liderança</li>
+        <li id="linhas_lista">Criatividade</li>
+        <li id="linhas_lista">Trabalho em Equipe</li>
+        <li id="linhas_lista">Adaptabilidade</li>
+        <li id="linhas_lista">Resolução de Conflitos</li>
+        <li id="linhas_lista">Dedicado</li>
+        
+    </ul>
+
+    <h3>Cursos</h3>
+    <ul id="lista">
+        <li id="linhas_lista">Informática Profissionalizante</li>
+        <li id="linhas_lista">Inglês Intermediário</li>
+        <li id="linhas_lista">Gestão Empresarial</li>
+        <li id="linhas_lista">Eletromecânico</li>
+        <li id="linhas_lista">Python, SQL, Javascript, HTML, CSS, C++,
+           React Native, NodeJS. </li>
+        <li id="linhas_lista">Administração</li>
+    </ul>
+</div>
+    
+<div class="container_historico">
+    <h1>GUSTAVO HENRIQUE CEBULLA</h1>
+    <h2>Cel: (41)98706-0601 </h2>
+    <h2>Email: gustavocebulla7@gmail.com<h2>
+    <h2>Linkedin: https://www.linkedin.com/in/gustavo-cebulla</h2>
+    <h2>FORMAÇÃO</h2>
+    <h3>Ensino Médio Completo - Centro Estadual de Educação Profissional de Curitiba</h3>
+    <h3>Cursando Ensino Superior: Graduação em Tecnologia da Informação - Centro Universitario Unisantacruz </h3>
+    <h3>EXPERIÊNCIAS</h3>
+    <h3 id="empresa">Aprendiz - Grupo OVD</h3>
+    <hr>
+</div>
+</main>
+
+    <footer>
+      <img class="banner" src="../static/img/CLUBE-1-1110-x-115-px-2.png" alt="logo">
+      <p class="texto_copyrigth">&copy; Copyrigth by Python Aplication class S/A</p>
+    </footer>
+
+</body>
+</html>
+
+
+
